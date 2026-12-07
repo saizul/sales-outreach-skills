@@ -1,0 +1,16 @@
+Deal Name,Industry,Employees,Country,City,Amount,Stage,Create Date,Close Date,Lead Source
+D1,Garments,120,Bangladesh,Dhaka,"4,50,000",Closed Won,2026-01-05,2026-02-04,Referral
+D2,Garments,80,Bangladesh,Dhaka,"5,00,000",Closed Won,2026-02-01,2026-03-08,Referral
+D3,Garments,150,Bangladesh,Chattogram,4 lakh,Closed Won,2026-03-01,2026-04-02,LinkedIn
+D4,Garments,60,Bangladesh,Dhaka,"3,80,000",Closed Lost,2026-03-10,2026-04-20,Cold email
+D5,Garments,200,Bangladesh,Dhaka,"6,00,000",Closed Won,2026-04-01,2026-05-01,Referral
+D6,Garments,90,Bangladesh,Gazipur,"4,20,000",Closed Lost,2026-04-05,2026-05-15,Cold email
+D7,Retail,8,Bangladesh,Dhaka,"80,000",Closed Lost,2026-01-10,2026-01-30,Facebook
+D8,Retail,12,Bangladesh,Dhaka,"90,000",Closed Won,2026-02-10,2026-02-20,Facebook
+D9,Retail,5,Bangladesh,Sylhet,"60,000",Closed Lost,2026-03-03,2026-03-20,Facebook
+D10,Retail,7,Bangladesh,Dhaka,"70,000",Closed Lost,2026-04-03,2026-04-25,Cold email
+D11,Retail,15,Bangladesh,Dhaka,"1,00,000",Closed Lost,2026-05-03,2026-05-25,Facebook
+D12,Pharma,300,Bangladesh,Dhaka,12 lakh,Closed Won,2026-02-01,2026-04-01,Referral
+D13,Pharma,250,Bangladesh,Dhaka,"10,00,000",Closed Won,2026-05-01,2026-07-01,LinkedIn
+D14,Logistics,60,Bangladesh,Chattogram,"3,00,000",Closed Lost,2026-06-01,2026-06-30,Cold email
+D15,Logistics,70,Bangladesh,Chattogram,"3,50,000",Negotiation,2026-07-01,,LinkedIn

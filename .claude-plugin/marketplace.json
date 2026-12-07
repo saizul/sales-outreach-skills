@@ -1,0 +1,40 @@
+{
+  "name": "sales-outreach-skills",
+  "description": "Agent Skills for B2B sales outreach: ideal customer profile from CRM deals, prospect research briefs, cold email and LinkedIn sequences with a spam and claims linter, objection handling, discovery-call prep with notes to CRM fields, and proposal outlines.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://saizul.com/"
+  },
+  "plugins": [
+    {
+      "name": "sales-outreach-skills",
+      "source": "./",
+      "description": "Agent Skills that help Claude Code and Codex run honest B2B sales outreach: build an ideal customer profile from a CRM deals CSV (win rate, deal size and cycle by segment), write prospect research briefs from public sources, draft cold email, follow-up and LinkedIn sequences checked by a linter for spammy or unsupported claims, length, placeholders, links, CTA and opt-out lines, handle common objections, prepare discovery calls (SPIN, BANT, MEDDIC) and turn call notes into CRM fields (budget in BDT/Taka/lakh/crore or USD, timeline, decision makers, next step), and outline proposals. Nothing is ever sent on your behalf.",
+      "category": "productivity",
+      "tags": [
+        "sales",
+        "b2b-sales",
+        "cold-email",
+        "outreach",
+        "linkedin",
+        "prospecting",
+        "icp",
+        "crm",
+        "discovery-call",
+        "proposal",
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "bangladesh"
+      ],
+      "skills": [
+        "./skills/sales-icp-builder",
+        "./skills/sales-prospect-brief",
+        "./skills/sales-outreach-sequence",
+        "./skills/sales-objection-handling",
+        "./skills/sales-discovery-call",
+        "./skills/sales-proposal-outline"
+      ]
+    }
+  ]
+}
